@@ -1,0 +1,16 @@
+ITELEC2 WEEK 6 COMPLETE STARTER PACKAGE
+
+Read Documentation/README_FIRST.txt first.
+
+The package includes:
+- C# WinForms project source
+- SQL Server LocalDB database creation script
+- Part A safe patch plan and presentation script
+- Part B feature implementation notes
+- Part C ClickOnce deployment and test plan
+- Part D maintenance and patching plan
+- CSV test cases
+
+This is a source project package. It has not been compiled or deployed in this
+environment. You must run it in Visual Studio on Windows, install/prepare
+LocalDB, and perform the ClickOnce installation/update tests before submission.

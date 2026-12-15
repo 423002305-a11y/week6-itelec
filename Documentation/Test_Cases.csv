@@ -1,0 +1,13 @@
+Test ID,Feature,Steps,Expected Result,Actual Result,Status
+T01,First account,Create a username and password of at least 8 characters,Account is created with salt and hash,To be tested,Not run
+T02,Login,Enter correct credentials,Main form opens,To be tested,Not run
+T03,Invalid login,Enter wrong username or password,Generic error message appears,To be tested,Not run
+T04,Add student,Enter valid student fields and click Add Student,Record appears in grid and database,To be tested,Not run
+T05,Duplicate ID,Add an existing Student ID,Application shows friendly error,To be tested,Not run
+T06,Update student,Select a row and change details,Record is updated,To be tested,Not run
+T07,Delete student,Select a row and confirm delete,Record is deleted,To be tested,Not run
+T08,CSV export,Export and open file in Excel,Columns and header are correct,To be tested,Not run
+T09,Settings,Save course setting and restart app,Setting remains saved,To be tested,Not run
+T10,Logging,Trigger a handled error,Log entry contains time level version and message,To be tested,Not run
+T11,ClickOnce,Install on second Windows account/computer,App installs and launches,To be tested,Not run
+T12,ClickOnce update,Publish higher version and open installed app,Configured update behavior occurs,To be tested,Not run
